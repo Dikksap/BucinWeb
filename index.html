@@ -18,12 +18,12 @@
         </button>
     </div>
 
-    <audio id="bucinMusic" loop>
+    <audio id="bucinMusic" loop preload="none">
         <source src="Romantic-Day-chosic.com_.mp3" type="audio/mpeg">
         Browser kamu tidak mendukung pemutar audio.
     </audio>
 
-    <canvas id="falling-hearts-canvas"></canvas>
+    <canvas id="falling-hearts-canvas" aria-hidden="true"></canvas>
 
     <header class="main-header">
         <div class="container">
@@ -66,8 +66,8 @@
         <section id="guestbook">
             <h2 class="section-title">Tinggalkan Jejak Cinta 💌</h2>
             <form id="guestbook-form">
-                <input type="text" id="guest-name" placeholder="Nama Kamoeh..." required>
-                <textarea id="guest-message" placeholder="Tulis pesanmu di sini, Czayank..." required></textarea>
+                <input type="text" id="guest-name" placeholder="Nama Kamoeh..." maxlength="50" required>
+                <textarea id="guest-message" placeholder="Tulis pesanmu di sini, Czayank..." maxlength="500" required></textarea>
                 <button type="submit" class="glowing-button">
                     <i class="fas fa-paper-plane"></i> Kirim Pesan!
                 </button>
@@ -83,8 +83,6 @@
         <p>Made with <span class="heart-icon">❤️</span> by R&A | Copyright © 2025</p>
     </footer>
 
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script type="module" src="main.js">   
-    </script>
+    <script type="module" src="main.js"></script>
 </body>
 </html>
